@@ -28,3 +28,6 @@ Long story short - don't bother trying to get a fully functional ROS operational
 ## Installation Links
 - For installing Docker Engine, the link is [here](https://docs.docker.com/engine/install/ubuntu/)
 - Remember to examine the post-installation details [here](https://docs.docker.com/engine/install/linux-postinstall/) to ensure that you don't need to run ```sudo``` everytime you want to interface Docker.
+
+## Some final comments
+Just note that for most of the tutorial, I still rely and use the older versions of ```docker-compose.yaml``` in regard to their syntax. There are newer versions which have a bit more granularity in control of certain things such as how many GPUs that the container has access to during runtime.
